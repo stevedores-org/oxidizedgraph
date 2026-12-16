@@ -47,7 +47,7 @@ chrono = { version = "0.4", features = ["serde"] }
 sha2 = "0.10"
 derive_builder = "0.20"
 crossbeam-channel = "0.5"
-git2 = "0.19"
+git2 = "0.20"
 axum = "0.7"
 
 # Kubernetes worker spawning (issue #41) - optional, enabled in-cluster
